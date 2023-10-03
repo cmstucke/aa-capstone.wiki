@@ -1,1 +1,1 @@
-![etsy-schema (2)](https://github.com/cmstucke/aa-capstone/assets/130004583/9d69fbe3-0794-4de2-bf61-703be7b0b563)
+![etsy-schema (4)](https://github.com/cmstucke/aa-capstone/assets/130004583/9a28b8b0-ee37-4d09-bcbc-16b1935af7fe)
