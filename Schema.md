@@ -1,1 +1,0 @@
-![etsy-schema (4)](https://github.com/cmstucke/aa-capstone/assets/130004583/9a28b8b0-ee37-4d09-bcbc-16b1935af7fe)
