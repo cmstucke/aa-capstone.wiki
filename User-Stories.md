@@ -97,7 +97,7 @@
       - When I successfully submit a review, I should see my scale rating affect the aggregate rating of a product on its details page without refreshing.
       - If I have left a comment, I want to see it added to the reviews with its associated rating to the product's details page without refreshing.
 
-### Update a Review
+## Update a Review
 - As an unregistered or unauthorized user, I should be redirected if I try to access the route to edit a Review by its id.
 - As a registered user and creator of a Review, I want to be able to see the option to update a Review that I've created through a modal on the associated Product's details page on `/products/:product_id`.
 - As a registered user that has left Reviews, their Reviews with links to edit them on their respective Product pages will available through a User authorized route.
