@@ -81,10 +81,10 @@
   - When the empty-Cart link is selected, I should be given a modal to confirm the action with the option to cancel or continue.
   - Upon successful deletion, the Cart and its associated Purchases relationships are deleted. The cart page shows empty indicating that the user has no selected Products for to purchase.
 
+# Future implementation
+
 ## Get all Reviews for a Product
 - As an unregistered or unauthorized user, I want to be able to view a list of all reviews for a Product through the details page for that Product with its details on `/products/:product_id`.
-
-# Future implementation
 
 ## Create a Review
 - As a an unregistered user, I should either not see the link to the create review form, or it should only return an error instructing signup in order to create reviews.
